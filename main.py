@@ -61,7 +61,7 @@ ML_BLOCKED        = Counter("ml_blocked_total",            "Requests blocked by 
 # ─────────────────────────────────────────────
 WINDOW    = 100     # Rate limit window in seconds
 LIMIT     = 10000   # Max requests in window
-THRESHOLD = 30      # Risk score threshold for blocking
+THRESHOLD = 35      # Risk score threshold for blocking
 
 # ─────────────────────────────────────────────
 # UTILITY FUNCTIONS
